@@ -37,8 +37,9 @@ This project showcases a microservices-based backend architecture for a simple m
 Start with the **DiscoveryServer**, then run each remaining service using an IDE or:
 
 ```bash
-mvn spring-boot:run```
-
+mvn spring-boot:run
+```
+---
 
 ##📍 Available Endpoints
 
